@@ -1,154 +1,177 @@
-#menu {
-    background: #0099CC;
-    height: 45px;
-    padding-left: 18px;
-    border-radius: 10px;
+/* Estilos Base: Inspirados en una estética limpia y moderna (ej. paleta de blancos, grises y un color de acento) */
+
+:root {
+    /* Fuentes (de Google Fonts: Montserrat para títulos, Lora para cuerpo) */
+    --fuente-principal: 'Montserrat', sans-serif;
+    --fuente-secundaria: 'Lora', serif;
+
+    /* Colores */
+    --color-fondo: #f9f9f9;
+    /* Blanco muy ligero */
+    --color-texto: #333333;
+    /* Gris oscuro para el texto */
+    --color-acento: #007aff;
+    /* Azul brillante (estilo Apple) */
+    --color-acento-oscuro: #005bb5;
+    --color-gris-claro: #eeeeee;
 }
 
-#menu ul,
-#menu li {
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-secundaria);
+    font-size: 18px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--fuente-principal);
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+/* ------------------------------------------- */
+/* ESTRUCTURA PRINCIPAL (Ancho Variable)       */
+/* ------------------------------------------- */
+
+.contenedor-principal {
+    /* Ancho variable: mínimo 1000px, máximo 2000px */
+    max-width: 2000px;
+    min-width: 1000px;
+    width: 90%;
+    /* Usa el 90% del ancho disponible para que respire en pantallas grandes */
     margin: 0 auto;
-    padding: 0;
-    list-style: none
+    /* Centra el contenedor en la página */
+    padding: 0 20px;
+    /* Relleno a los lados para que el contenido no toque los bordes */
 }
 
-#menu ul {
-    width: 100%;
-    text-align: left;
+/* ------------------------------------------- */
+/* CABECERA (HEADER) Y NAVEGACIÓN (NAV)        */
+/* ------------------------------------------- */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-gris-claro);
 }
 
-#menu li {
-    display: inline-block;
-    position: relative;
+#menu-principal ul {
+    display: flex;
+    gap: 30px;
+    /* Espacio entre elementos del menú */
 }
 
-#menu a {
-    display: block;
-    line-height: 45px;
-    padding: 0 14px;
-    text-decoration: none;
-    color: #FFFFFF;
-    font-size: 16px;
+#menu-principal a {
+    padding: 10px 0;
+    transition: color 0.3s;
+    font-family: var(--fuente-principal);
+    font-weight: 500;
 }
 
-#menu a.dropdown-arrow:after {
-    content: "\25BE";
-    margin-left: 5px;
+#menu-principal a:hover {
+    color: var(--color-acento);
 }
 
-#menu li a:hover {
-    color: #0099CC;
-    background: #F2F2F2;
+/* Estilo para el botón de la cabecera (CTA) */
+.boton {
+    background-color: var(--color-acento);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s;
 }
 
-#menu input {
-    display: none;
-    margin: 0;
-    padding: 0;
-    height: 45px;
-    width: 100%;
-    opacity: 0;
-    cursor: pointer
+.boton:hover {
+    background-color: var(--color-acento-oscuro);
 }
 
-#menu label {
-    display: none;
-    line-height: 45px;
+/* ------------------------------------------- */
+/* CONTENIDO PRINCIPAL (MAIN)                  */
+/* ------------------------------------------- */
+
+/* Estilos de la Hero Section */
+#hero {
     text-align: center;
-    position: absolute;
-    left: 35px
+    padding: 80px 0;
 }
 
-#menu label:before {
-    font-size: 1.6em;
-    color: #FFFFFF;
-    content: "\2261";
-    margin-left: 20px;
+#hero img {
+    width: 80%;
+    margin: 40px auto 0;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-#menu ul.sub-menus {
-    height: auto;
-    overflow: hidden;
-    width: 170px;
-    background: #444444;
-    position: absolute;
-    z-index: 99;
-    display: none;
+/* Estructura para la sección de artículos */
+#articulos-destacados {
+    padding: 60px 0;
 }
 
-#menu ul.sub-menus li {
-    display: block;
-    text-align: left;
-    width: 100%;
+.grid-articulos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas iguales */
+    gap: 30px;
+    margin-top: 30px;
 }
 
-#menu ul.sub-menus a {
-    color: #FFFFFF;
-    font-size: 16px;
+.tarjeta-proyecto {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
 
-#menu li:hover ul.sub-menus {
-    display: block
+.tarjeta-proyecto img {
+    margin-bottom: 15px;
+    border-radius: 4px;
 }
 
-#menu ul.sub-menus a:hover {
-    background: #F2F2F2;
-    color: #444444;
+/* Estilos de la barra lateral */
+#barra-lateral {
+    background-color: var(--color-gris-claro);
+    padding: 20px;
+    margin: 40px 0;
+    border-radius: 5px;
 }
 
-@media screen and (max-width: 800px) {
-    #menu {
-        position: relative
-    }
+/* ------------------------------------------- */
+/* PIE DE PÁGINA (FOOTER)                      */
+/* ------------------------------------------- */
 
-    #menu ul {
-        background: #444444;
-        position: absolute;
-        top: 100%;
-        right: 0;
-        left: 0;
-        z-index: 3;
-        height: auto;
-        display: none;
-        text-align: left;
-    }
-
-    #menu ul.sub-menus {
-        width: 100%;
-        position: static;
-    }
-
-    #menu ul.sub-menus a {
-        padding-left: 30px;
-    }
-
-    #menu li {
-        display: block;
-        float: none;
-        width: auto;
-    }
-
-    #menu input,
-    #menu label {
-        position: absolute;
-        top: 0;
-        left: 0;
-        display: block
-    }
-
-    #menu input {
-        z-index: 4
-    }
-
-    #menu input:checked+label {
-        color: #FFFFFF
-    }
-
-    #menu input:checked+label:before {
-        content: "\00d7"
-    }
-
-    #menu input:checked~ul {
-        display: block
-    }
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-texto);
+    /* Fondo oscuro */
+    color: white;
+    padding: 30px 20px;
+    border-top: 5px solid var(--color-acento);
 }
+
+.redes-sociales a {
+    margin-left: 15px;
+    font-size: 1.5rem;
+    color: var(--color-gris-claro);
+    transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+    color: var(--color-acento);
+    /* Iconos de color acento al pasar el ratón */
+}
+
+/* ------------------------------------------- */
+/* INTERACCIÓN DEL MENÚ (Ejemplo simple)       */
+/* ------------------------------------------- */
+/* Para una interacción más compleja como la de css3-menu-generator, 
+   tendrías que pegar el código CSS generado aquí. 
+   El ejemplo actual tiene un hover simple.
+*/

@@ -1,90 +1,139 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
-    <title>HTML 5 Boilerplate</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boilerplate Web Moderna | Título Provisional</title>
+    <meta
+      name="description"
+      content="Estructura base de un sitio web moderno y responsivo."
+    />
+    <meta
+      name="keywords"
+      content="web, html5, css3, boilerplate, diseño web, plantilla"
+    />
+    <meta name="author" content="Tu Nombre" />
 
-    <link rel="stylesheet" href="./node_modules/normalize.css/normalize.css" />
+    <link rel="stylesheet" href="/css/normalize.css" />
 
-    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="/css/styles.css" />
 
-    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
 
-    <link rel="stylesheet" href="./css/aside.css" />
-
-    <script src="./js/script.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMD/CDQeW+h/uDTHy/Yx59Uq0M177j/2qGz61eN30L/h4K1G6l5B91Jg5h5c0G9A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
-
   <body>
-    <div class="container">
-      <header>
-        <h1>Three words</h1>
-
-        <nav id="menu">
-          <input
-            type="checkbox"
-            id="responsive-menu"
-            onclick="updatemenu()"
-          /><label></label>
+    <div class="contenedor-principal">
+      <header id="cabecera">
+        <h1>Logo del Sitio</h1>
+        <nav id="menu-principal">
           <ul>
-            <li><a href="http://">Home</a></li>
-
-            <li>
-              <a class="dropdown-arrow" href="http://">Products</a>
-
-              <ul class="sub-menus">
-                <li><a href="http://">Products 1</a></li>
-
-                <li><a href="http://">Products 2</a></li>
-
-                <li><a href="http://">Products 3</a></li>
-
-                <li><a href="http://">Products 4</a></li>
-              </ul>
-            </li>
-
-            <li><a href="http://">About</a></li>
-
-            <li>
-              <a class="dropdown-arrow" href="http://">Services</a>
-
-              <ul class="sub-menus">
-                <li><a href="http://">Services 1</a></li>
-
-                <li><a href="http://">Services 2</a></li>
-
-                <li><a href="http://">Services 3</a></li>
-              </ul>
-            </li>
-
-            <li><a href="http://">Contact Us</a></li>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
+        <div class="cta-cabecera">
+          <a href="#" class="boton">Acción</a>
+        </div>
       </header>
 
-      <main>
-        <header>
-          <h2>five words</h2>
-        </header>
-
-        <section>
-          <h2>three words</h2>
-
-          <p>forty-six words</p>
-
-          <p>forty-four words</p>
+      <main id="contenido-principal">
+        <section id="hero">
+          <h2>Título Destacado del Sitio</h2>
+          <p>Breve descripción que enganche al usuario.</p>
+          <img
+            src="placeholder.jpg"
+            alt="Persona usando un dispositivo moderno para ilustrar la innovación."
+          />
         </section>
 
-        <section>
-          <h3>seven words</h3>
-
-          <p>sixty-eight words</p>
-
-          <p>forty-four words</p>
+        <section id="articulos-destacados">
+          <h3>Nuestros Últimos Proyectos</h3>
+          <div class="grid-articulos">
+            <article class="tarjeta-proyecto">
+              <img
+                src="lorem-img-1.jpg"
+                alt="Imagen representativa del artículo 1: Lorem Ipsum tema uno."
+              />
+              <h4>Título del Artículo 1</h4>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias
+                deleniti inventore...
+              </p>
+              <a href="#">Leer más &raquo;</a>
+            </article>
+            <article class="tarjeta-proyecto">
+              <img
+                src="lorem-img-2.jpg"
+                alt="Imagen representativa del artículo 2: Otro tema interesante."
+              />
+              <h4>Título del Artículo 2</h4>
+              <p>
+                Consectetur adipisicing elit. Iste placeat, temporibus cum et
+                nihil.
+              </p>
+              <a href="#">Leer más &raquo;</a>
+            </article>
+            <article class="tarjeta-proyecto">
+              <img
+                src="lorem-img-3.jpg"
+                alt="Imagen representativa del artículo 3: El tercer pilar."
+              />
+              <h4>Título del Artículo 3</h4>
+              <p>
+                Placeat, temporibus cum et nihil inventore, magnam aperiam vitae
+                illum.
+              </p>
+              <a href="#">Leer más &raquo;</a>
+            </article>
+          </div>
         </section>
+
+        <aside id="barra-lateral">
+          <h4>Información Adicional</h4>
+          <p>
+            Aquí puedes poner enlaces a noticias, publicidad o contenido
+            relacionado.
+          </p>
+          <ul>
+            <li>Enlace útil 1</li>
+            <li>Enlace útil 2</li>
+          </ul>
+        </aside>
       </main>
 
-      <footer>
-        <p>five words</p>
+      <footer id="pie-de-pagina">
+        <div class="info-contacto">
+          <p>&copy; 2025 Nombre del Sitio. Todos los derechos reservados.</p>
+        </div>
+
+        <div class="redes-sociales">
+          <a href="#" aria-label="Síguenos en Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="#" aria-label="Síguenos en X (Twitter)"
+            ><i class="fab fa-x-twitter"></i
+          ></a>
+          <a href="#" aria-label="Visita nuestro perfil en Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Conéctate con nosotros en LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+        </div>
       </footer>
     </div>
   </body>
