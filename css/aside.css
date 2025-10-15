@@ -1,0 +1,25 @@
+aside {
+    /* 1. Fondo y Color de Texto */
+    background-color: #f4f4f4;
+    /* Un gris muy claro para el fondo */
+    color: #333;
+    /* Color de texto oscuro para que se lea bien */
+
+    /* 2. Espacio (Relleno y Margen) */
+    padding: 15px;
+    /* Relleno interior: espacio entre el texto y el borde */
+    margin: 20px 0;
+    /* Margen exterior: espacio por encima y por debajo del aside */
+
+    /* 3. Borde */
+    border-left: 5px solid #007bff;
+    /* Una línea azul a la izquierda para hacerlo notar */
+    border-radius: 5px;
+    /* Bordes ligeramente redondeados */
+
+    /* 4. Tipografía (Opcional) */
+    font-family: Arial, sans-serif;
+    /* Un tipo de letra simple */
+    font-size: 0.9em;
+    /* Un poco más pequeño que el texto normal */
+}
